@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhize Visuals - Premium Brand Identity Studio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        header { background: linear-gradient(to right, #1e3a8a, #3b82f6); color: white; padding: 80px 20px; text-align: center; }
+        nav { background-color: #111827; padding: 15px; text-align: center; }
+        nav a { color: white; margin: 0 20px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #28a745; }
+        section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+        #about, #services, #contact { background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 40px; margin-bottom: 40px; }
+        #portfolio { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .portfolio-item { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .portfolio-item:hover { transform: translateY(-10px); }
+        .portfolio-item img { width: 100%; height: auto; display: block; }
+        .portfolio-item p { padding: 15px; text-align: center; font-weight: bold; color: #1e3a8a; }
+        .btn { display: inline-block; background: #28a745; color: white; padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; margin-top: 15px; }
+        .btn:hover { background: #218838; }
+        footer { background: #111827; color: white; text-align: center; padding: 20px; }
+        @media (max-width: 768px) { nav a { display: block; margin: 15px 0; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rhize Visuals</h1>
+        <p>Premium Brand Identity Design | Logos, Full Visual Systems & Branding</p>
+        <p>Timeless designs rooted in African authenticity, crafted for global impact.</p>
+        <a href="#contact" class="btn">Start Your Project</a>
+    </header>
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <section id="home">
+        <h2>Welcome to Rhize Visuals</h2>
+        <p>We help businesses stand out with premium, strategic brand identities that blend cultural depth and modern elegance.</p>
+    </section>
+    
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Rhize Visuals is a premium brand identity studio based in Kampala, Uganda, specializing in timeless logos and complete visual systems that help businesses stand out globally.</p>
+        <p>We craft captivating yet professional brand identities – from strategic logos with subtle depth and organic textures to full packages including color palettes, typography, guidelines, stationery, social templates, and real-world mockups.</p>
+        <p>Bringing fresh African-inspired authenticity blended with 2026 global trends (bold refined colors, handwritten elements, elemental folk vibes), we deliver designs that drive recognition and growth.</p>
+        <p>Our focused team is time-sensitive, detail-oriented, and committed to seamless collaboration. One point of contact for the entire process.</p>
+        <p>We also provide expert social media management to bring your brand identity to life online – including strategy, content creation, posting schedules, engagement, and performance tracking.</p>
+        <p>Ready to elevate your brand? Invite me to your project!</p>
+    </section>
+    
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li><strong>Premium Brand Identity</strong>: Timeless logos, full visual systems, color palettes, typography, brand guidelines.</li>
+            <li><strong>Collateral & Assets</strong>: Stationery, business cards, social media templates, real-world mockups.</li>
+            <li><strong>Social Media Management</strong>: Custom strategy, content creation, scheduling, engagement, analytics & growth.</li>
+        </ul>
+        <p>Custom packages tailored to your vision – contact us for a quote.</p>
+    </section>
+    
+    <section id="portfolio">
+        <h2>Portfolio Highlights</h2>
+        <div class="portfolio-item">
+            <img src="https://worldbranddesign.com/wp-content/uploads/2024/12/Timeless-08.jpg" alt="Timeless Wellness Brand Identity">
+            <p>Premium Timeless Logo & Branding with Organic Depth</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2422144618200320" alt="Complete Brand Style Guidelines">
+            <p>Full Brand Identity System & Guidelines</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1371519250140038" alt="African-Inspired Logo Design">
+            <p>Timeless Logo with African-Inspired Elements</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://img.freepik.com/free-vector/set-professional-business-stationery-template-corporate-identity_1017-51342.jpg" alt="Professional Stationery Mockup">
+            <p>Corporate Stationery & Collateral Mockup</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://thumbs.dreamstime.com/b/believe-yourself-retro-typography-poster-vibrant-retro-style-typographic-poster-featuring-motivational-phrase-your-416244847.jpg" alt="Motivational Typography Poster">
+            <p>Bold Motivational Design with Handwritten Vibes</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://designshack.net/wp-content/uploads/utilitarian-real-estate-instagram-template-kit-986-1.jpg" alt="Social Media Template Kit">
+            <p>Social Media Templates & Assets</p>
+        </div>
+        <!-- Replace src with your own images when ready -->
+    </section>
+    
+    <section id="contact">
+        <h2>Get in Touch</h2>
+        <p>Based in Kampala, Uganda – Serving clients worldwide.</p>
+        <p>Phone: <a href="tel:+256759452462">+256759452462</a></p>
+        <p>Email: <a href="mailto:rhizevisuals@gmail.com">rhizevisuals@gmail.com</a></p>
+        <p>Follow us: <a href="https://x.com/Rhizevisuals">X</a> | <a href="https://www.instagram.com/rhizevisuals">Instagram</a> | <a href="https://ug.linkedin.com/in/rhize-visuals-631044362">LinkedIn</a></p>
+        <a href="mailto:rhizevisuals@gmail.com?subject=Brand%20Project%20Inquiry" class="btn">Invite to Your Project</a>
+    </section>
+    
+    <footer>
+        © 2026 Rhize Visuals. All rights reserved.
+    </footer>
+</body>
+</html>
